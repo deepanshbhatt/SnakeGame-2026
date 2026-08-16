@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=New+Tegomin&display=swap');
+
+@theme {
+  --font-tegomin: 'New Tegomin', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
